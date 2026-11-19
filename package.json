@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc -b && vite build",
     "lint": "eslint .",
     "test:varipanam": "tsx src/features/varipanam/rules/varipanamRules.test.ts",
     "test:trade-license": "tsx src/features/trade-license/rules/tradeLicenseRules.test.ts",
