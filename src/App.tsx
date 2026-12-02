@@ -1,4 +1,4 @@
-import { BrowserRouter, HashRouter } from 'react-router-dom'
+import { BrowserRouter } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext'
 import { AuthProvider } from './context/AuthContext'
 import { SidebarProvider } from './context/SidebarContext'
@@ -8,12 +8,6 @@ import { FinanceProvider } from './features/context/FinanceContext'
 import AppRoutes from './routes/AppRoutes'
 import './App.css'
 
-const isElectron =
-  Boolean(window.electronAPI?.isElectron) ||
-  window.location.protocol === 'file:'
-
-const Router = isElectron ? HashRouter : BrowserRouter
-
 export default function App() {
   return (
     <ThemeProvider>
@@ -22,9 +16,9 @@ export default function App() {
           <LeaveProvider>
             <KpiProvider>
               <FinanceProvider>
-                <Router>
+                <BrowserRouter>
                   <AppRoutes />
-                </Router>
+                </BrowserRouter>
               </FinanceProvider>
             </KpiProvider>
           </LeaveProvider>
