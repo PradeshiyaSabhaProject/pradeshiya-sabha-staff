@@ -10,10 +10,10 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+release
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -23,9 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 
-.env
 screenshots
 docs
 export-sonar-issues.js
 README-*.md
 sonar-*.csv
+config.bat
